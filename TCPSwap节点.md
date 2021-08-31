@@ -109,13 +109,13 @@ sudo tcpswap log phost
 sudo tcpswap config show
 
 访问下面网页: 
-
-
-![img](file:///C:\Users\LT\AppData\Local\Temp\ksohtml29036\wps12.jpg)
+http://testnet.tcpswap.network/?rpc=ws://1.14.147.89:9944
 
 注意：打开页面，需要安装本地节点，不然页面空白（提示：集群挖矿，所有矿机,IP设置不同，助记词一致即可）
 
 矿机节点可以连接到同一个node节点。也就是助记词可以相同，安装node节点的机器ip地址可以相同。
+
+
 
 点击链接，输入币安链地址，设置质押地址
 
