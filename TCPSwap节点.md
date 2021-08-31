@@ -7,11 +7,9 @@
 sudo -i
 
 
-
 ### 1.1 docker 安装
 
 sudo apt-get install docker.io
-
 
 
 ### 1.2 下载QuarkSwap安装包
@@ -19,29 +17,23 @@ sudo apt-get install docker.io
 wget http://tcpswap.network/tcpswap-mining-scripts/main.zip
 ​
 
-
 ### 1.3 安装unzip
 
 sudo apt-get install wget unzip
 
 
-
 ### 1.4 解压安装包
 
 unzip main.zip
-
-
 ​
 ### 1.5 去解压路径
 
 cd tcpswap-mining-scripts
 
 
-​
 ### 1.6 授权脚本安装
 
 sudo chmod +x install.sh
-
 
 
 ### 1.7 执行脚本拉取docker上Quear源并启动
@@ -49,11 +41,9 @@ sudo chmod +x install.sh
 sudo ./install.sh
 
 
-
 ### 1.8 创建docker文件
 
 sudo touch /etc/docker/daemon.json
-
 
 
 ### 1.9 设置docker加速
