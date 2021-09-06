@@ -3,7 +3,9 @@
 ## 0.名词解析
 node节点（对应的命令是tcpswap start node）指运行了tcpswap start node 的机器，node节点一个账号运行一个就足够了。
 
-phost节点（对应的命令是tcpswap start phost)指矿机。每个物理矿机运行一个。
+一个账号对应一个node节点。所以多运行的node节点就不能同步了。一个账号只能运行一个node节点。
+
+phost节点（对应的命令是tcpswap start phost)指矿机。每个物理矿机运行一个。一个账号可以运行很多矿机。
 
 多个phost矿机节点可以连接同一个node节点。
 
