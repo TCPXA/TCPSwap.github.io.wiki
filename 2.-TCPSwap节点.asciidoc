@@ -1,13 +1,13 @@
 # 安装节点与矿机
 
 ## 0.名词解析
-node节点（对应的命令是tcpswap start node）指运行了tcpswap start node 的机器
+node节点（对应的命令是tcpswap start node）指运行了tcpswap start node 的机器，node节点一个账号运行一个就足够了。
 
-phost节点（对应的命令是tcpswap start phost)指矿机。
+phost节点（对应的命令是tcpswap start phost)指矿机。每个物理矿机运行一个。
 
-多个phost矿机节点可以连接一个node节点。
+多个phost矿机节点可以连接同一个node节点。
 
-全节点：指同时运行了node节点和phost节点的机器。
+全节点：指安装了node节点和phost节点的机器。
 
 ## 1.安装全节点
 
