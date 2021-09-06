@@ -11,7 +11,7 @@ phost节点（对应的命令是tcpswap start phost)指矿机。每个物理矿�
 
 全节点：指安装了node节点和phost节点的机器。
 
-可以这样理解：node节点相当于chia的节点。phost节点相当于chia收割机。
+可以这样对比理解：node节点对应于chia的节点。phost节点对应于chia收割机。
 
 ## 1.安装全节点
 
