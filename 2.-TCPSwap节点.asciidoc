@@ -63,11 +63,11 @@ sudo vim /etc/docker/daemon.json
 
 
 
-### 2.0 重新加载服务配置文件
+### 1.10 重新加载服务配置文件
 sudo  systemctl daemon-reload
 
 
-### 2.1 启动
+### 1.11 启动
 
 echo ${pawd}|sudo -S tcpswap install
 
