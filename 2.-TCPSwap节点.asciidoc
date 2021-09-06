@@ -82,7 +82,7 @@ tcpswap config set
 
 注意：使用节点命令时需要在root用户下使用
 
-### 使用 status 命令运行 
+### 使用 命令运行 
 
 sudo tcpswap start node
 
