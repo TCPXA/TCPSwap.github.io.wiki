@@ -80,11 +80,11 @@ tcpswap config set
 
 手动开始添加输入
 
-## 2.节点命令
+## 2.Node节点命令
 
 注意：使用节点命令时需要在root用户下使用
 
-### 使用 命令运行 
+### 启动node节点
 
 sudo tcpswap start node
 
@@ -94,7 +94,7 @@ sudo tcpswap status
 
 ### 查看矿机日志
 
-sudo tcpswap logs phost
+sudo tcpswap logs node
 
 ### 查看矿机配置
 
