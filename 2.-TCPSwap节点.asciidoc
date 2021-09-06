@@ -84,7 +84,7 @@ tcpswap config set
 
 ### 使用 status 命令运行 
 
-sudo tcpswap start
+sudo tcpswap start node
 
 ### 查看运行情况
 
