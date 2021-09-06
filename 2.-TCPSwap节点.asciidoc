@@ -67,7 +67,7 @@ sudo vim /etc/docker/daemon.json
 sudo  systemctl daemon-reload
 
 
-### 1.11 启动
+### 1.11 安装及设置
 
 echo ${pawd}|sudo -S tcpswap install
 
