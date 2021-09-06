@@ -2,6 +2,7 @@
 
 ## 0.名词解析
 node节点（对应的命令是tcpswap start node）指运行了tcpswap start node 的机器
+
 phost节点（对应的命令是tcpswap start phost)指矿机。
 
 ## 1.安装矿机
