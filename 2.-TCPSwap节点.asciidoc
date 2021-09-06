@@ -5,7 +5,7 @@ node节点（对应的命令是tcpswap start node）指运行了tcpswap start no
 
 phost节点（对应的命令是tcpswap start phost)指矿机。
 
-## 1.安装矿机
+## 1.安装全节点
 
 ###  1.0 切换到root用户
 
