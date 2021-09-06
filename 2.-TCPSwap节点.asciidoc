@@ -100,6 +100,12 @@ sudo tcpswap logs node
 
 sudo tcpswap config show
 
+
+### 停止node节点
+
+sudo tcpswap stop node
+
+
 访问下面网页: 
 http://testnet.tcpswap.network
 
