@@ -120,7 +120,7 @@ Vl1算法对应的质押要求是500个qua，如果账户下属矿机数量是X�
 由于现在是测试网所以不需要质押。
 
 ## 4.如何只装矿机phost
-#1.0 运行
+#4.1 运行
 
 tcpswap  config  set
 
@@ -132,7 +132,7 @@ tcpswap  config  set
 
 已经安装好的node节点的ip地址。
 
-### 1.2 运行
+### 4.2 运行
 
 tcpswap  start  phost
 
@@ -141,10 +141,10 @@ tcpswap  start  phost
 
 ## 5.更新矿机
 
-### 1.0 运行更新命令
+### 5.1 运行更新命令
 tcpswap update
 
-### 1.2 运行
+### 5.2 运行
 tcpswap  start  phost
 
 or
