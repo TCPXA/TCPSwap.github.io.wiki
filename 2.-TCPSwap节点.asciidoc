@@ -101,9 +101,9 @@ sudo tcpswap logs node
 sudo tcpswap config show
 
 访问下面网页: 
-http://testnet.tcpswap.network/?rpc=ws://1.14.147.89:9944
+http://testnet.tcpswap.network
 
-注意：打开页面，需要安装本地节点，不然页面空白（提示：集群挖矿，所有矿机,IP设置不同，助记词一致即可）
+注意：打开页面，需要安装本地node节点，不然页面空白
 
 
 when the site cannot open you can change URL:'http://testnet.tcpswap.network/?rpc=ws://your_peerip:9944'
@@ -129,6 +129,7 @@ Vl1算法对应的质押要求是500个qua，如果账户下属矿机数量是X�
 由于现在是测试网所以不需要质押。
 
 ## 4.如何只装矿机phost
+
 #4.1 运行
 
 tcpswap  config  set
@@ -145,7 +146,7 @@ tcpswap  config  set
 
 tcpswap  start  phost
 
-
+（提示：集群挖矿，所有矿机,IP设置不同，助记词一致即可）
 
 
 ## 5.更新矿机
