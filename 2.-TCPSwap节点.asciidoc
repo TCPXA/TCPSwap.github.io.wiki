@@ -162,11 +162,18 @@ tcpswap  start  phost
 ## 5.更新矿机
 
 ### 5.1 运行更新命令
-tcpswap update
+tcpswap stop phost
+
+
+docker pull halilu3356/testnet-tcp-now
 
 ### 5.2 运行
 tcpswap  start  phost
 
-or
+## 6.ask
 
-sudo tcpswap start
+###6.1  do not use VMware
+
+###6.2  update phost daily
+
+
