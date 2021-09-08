@@ -1,5 +1,7 @@
 Welcome to the TCPSwap.github.io wiki!
 
+[wiki](https://github.com/TCPXA/TCPSwap.github.io/wiki/)
+
 [1. TCPSwap钱包教程](https://github.com/TCPXA/TCPSwap.github.io/wiki/1.-TCPSwap%E9%92%B1%E5%8C%85%E6%95%99%E7%A8%8B)
 
 [2. TCPSwap节点](https://github.com/TCPXA/TCPSwap.github.io/wiki/2.-TCPSwap%E8%8A%82%E7%82%B9)
