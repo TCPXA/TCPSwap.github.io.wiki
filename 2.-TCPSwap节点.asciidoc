@@ -178,6 +178,6 @@ tcpswap  start  phost
 
 ###  6.2  update phost daily
 
-经常更新phost矿机。因为矿机有时候会升级兼容更多的硬件，所以更新挖矿软件phost有利。
+经常更新phost矿机软件。因为phost有时候会升级兼容更多的硬件，所以更新挖矿软件phost有利。
 
 
