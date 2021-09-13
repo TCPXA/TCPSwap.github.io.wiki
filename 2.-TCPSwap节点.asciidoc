@@ -170,10 +170,10 @@ docker pull halilu3356/testnet-tcp-now
 ### 5.2 运行
 tcpswap  start  phost
 
-## 6.ask
+## 6.如何增加产矿量
 
-###6.1  do not use VMware
+###6.1  do not use VMware不要使用VMware等虚拟机。经验证使用vmware产出会非常少。
 
-###6.2  update phost daily
+###6.2  update phost daily经常更新phost矿机。因为矿机有时候会升级兼容更多的硬件，所以更新挖矿软件phost有利。
 
 
