@@ -1,5 +1,11 @@
 Welcome to the TCPSwap.github.io wiki!
 
+项目已经移动到https://gitee.com/ficashChia/TCPSwap.github.io/wikis/Home
+
+项目已经移动到https://gitee.com/ficashChia/TCPSwap.github.io/wikis/Home
+
+项目已经移动到https://gitee.com/ficashChia/TCPSwap.github.io/wikis/Home
+
 [wiki](https://github.com/TCPXA/TCPSwap.github.io/wiki/)
 
 [1. TCPSwap钱包教程](https://github.com/TCPXA/TCPSwap.github.io/wiki/1.-TCPSwap%E9%92%B1%E5%8C%85%E6%95%99%E7%A8%8B)
